@@ -14,7 +14,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" /><img src="./assets/stack-light.svg" width="100%" alt="Tech stack: TypeScript, React, Next.js, Node.js, Go, NestJS, Hono, Expo, Tailwind CSS, GraphQL, Rust, .NET, PostgreSQL, Redis, MongoDB, Drizzle ORM, Docker, AWS, GitHub Actions, OpenAI, Hugging Face, Solidity, Solana, Stripe" /></picture>
 </p>
 
-<h2 align="center">🚀 Projects</h2>
+<h2 align="center">🚀&nbsp; Projects</h2>
 
 <p align="center">
   <a href="https://www.khushalagarwal.dev/projects/vyloo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-vyloo-dark.svg" /><img src="./assets/project-vyloo-light.svg" width="49%" alt="Vyloo, an online pharmacy" /></picture></a>
@@ -23,7 +23,7 @@
   <a href="https://www.khushalagarwal.dev/projects/mera-coach"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-mera-coach-dark.svg" /><img src="./assets/project-mera-coach-light.svg" width="49%" alt="Mera Coach, an app for health coaches" /></picture></a>
 </p>
 
-<h2 align="center">🏙️ My year in code</h2>
+<h2 align="center">🏙️&nbsp; My year in code</h2>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skyline-dark.svg" /><img src="./assets/skyline-light.svg" width="100%" alt="3D skyline of my GitHub contributions over the last year, with streaks and top languages" /></picture>
