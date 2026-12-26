@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" /><img src="./assets/banner-light.svg" width="100%" alt="Khushal Agarwal, full-stack software engineer" /></picture>
 
-**Hi, I'm Khushal** <img src="./assets/wave.svg" width="22" height="22" alt="👋" /> I build AI, SaaS and mobile products end to end, from the database to the screen. I'm a Software Engineer III at Kreeda Labs in Pune, India, and I'm open to full-time, contract and freelance work.
+**Hi, I'm Khushal** <img src="./assets/wave.svg" width="22" height="22" align="top" alt="👋" /> I build AI, SaaS and mobile products end to end, from the database to the screen. I'm a Software Engineer III at Kreeda Labs in Pune, India, and I'm open to full-time, contract and freelance work.
 
 <p>
   <a href="https://www.khushalagarwal.dev"><img src="./assets/btn-globe.svg" height="36" alt="Portfolio" /></a>
